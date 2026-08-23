@@ -1,0 +1,244 @@
+{
+  "users": [
+    {
+      "id": "admin-owner-1",
+      "email": "admin",
+      "passwordHash": "$2b$10$L7rR9P3VfP7LLUaBtdL5bejrBwJWrHWX6ve0nH0xXX/S/tUnqZZWq",
+      "name": "Salon Owner",
+      "role": "owner",
+      "createdAt": "2026-08-23T10:18:14.361Z",
+      "updatedAt": "2026-08-23T10:27:54.796Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt-101",
+      "customerName": "Rahul Sharma",
+      "phone": "9820194821",
+      "serviceId": "haircut-men",
+      "serviceName": "Men’s Classic & Trendy Haircut",
+      "date": "2026-08-23",
+      "time": "11:00 AM",
+      "status": "confirmed",
+      "message": "Need clean low fade and light scissor trim on top",
+      "price": 250,
+      "createdAt": "2026-08-23T10:18:14.362Z",
+      "updatedAt": "2026-08-23T10:18:14.362Z",
+      "confirmedAt": "2026-08-23T10:18:14.362Z"
+    },
+    {
+      "id": "apt-102",
+      "customerName": "Pooja Verma",
+      "phone": "9833412093",
+      "serviceId": "facial-cleanse",
+      "serviceName": "Fruit / Gold / Diamond Facial",
+      "date": "2026-08-23",
+      "time": "02:30 PM",
+      "status": "pending",
+      "message": "Attending a family wedding tomorrow evening, need gold facial",
+      "price": 750,
+      "createdAt": "2026-08-23T10:18:14.362Z",
+      "updatedAt": "2026-08-23T10:18:14.362Z"
+    },
+    {
+      "id": "apt-103",
+      "customerName": "Amit Patel",
+      "phone": "9167234891",
+      "serviceId": "beard-grooming",
+      "serviceName": "Beard Trimming, Shaping & Shave",
+      "date": "2026-08-23",
+      "time": "05:00 PM",
+      "status": "confirmed",
+      "message": "Sharp beard line and hot towel",
+      "price": 150,
+      "createdAt": "2026-08-23T10:18:14.362Z",
+      "updatedAt": "2026-08-23T10:18:14.362Z",
+      "confirmedAt": "2026-08-23T10:18:14.362Z"
+    },
+    {
+      "id": "apt-104",
+      "customerName": "Sunita Kulkarni",
+      "phone": "9821389472",
+      "serviceId": "haircut-women",
+      "serviceName": "Women’s Haircut & Styling",
+      "date": "2026-08-23",
+      "time": "07:30 PM",
+      "status": "pending",
+      "message": "Looking for a short layered shoulder-length cut",
+      "price": 450,
+      "createdAt": "2026-08-23T10:18:14.362Z",
+      "updatedAt": "2026-08-23T10:18:14.362Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "haircut-men",
+      "name": "Men’s Classic & Trendy Haircut",
+      "category": "hair",
+      "description": "Precision cut, fade, scissor work, styling consultation and warm rinse finish.",
+      "popular": true,
+      "tag": "Popular",
+      "duration": "30 mins",
+      "durationMinutes": 30,
+      "price": 250,
+      "imageUrl": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Men & Young Adults"
+    },
+    {
+      "id": "haircut-women",
+      "name": "Women’s Haircut & Styling",
+      "category": "hair",
+      "description": "Layered cut, blunt cut, feathering, or bob with blow-dry and serum finish.",
+      "popular": true,
+      "tag": "Trending",
+      "duration": "45 mins",
+      "durationMinutes": 45,
+      "price": 450,
+      "imageUrl": "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Women & Teens"
+    },
+    {
+      "id": "beard-grooming",
+      "name": "Beard Trimming, Shaping & Shave",
+      "category": "hair",
+      "description": "Crisp beard alignment, hot towel treatment, straight razor edging, and nourishing beard oil.",
+      "popular": true,
+      "duration": "25 mins",
+      "durationMinutes": 25,
+      "price": 150,
+      "imageUrl": "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Men Grooming"
+    },
+    {
+      "id": "hair-spa",
+      "name": "Hair Spa & Scalp Therapy",
+      "category": "hair",
+      "description": "Deep conditioning scalp massage, steam treatment, anti-dandruff / moisture booster.",
+      "duration": "50 mins",
+      "durationMinutes": 50,
+      "price": 800,
+      "imageUrl": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Dry, frizzy or damaged hair"
+    },
+    {
+      "id": "hair-coloring",
+      "name": "Hair Coloring, Streaks & Highlights",
+      "category": "hair",
+      "description": "Root touch-ups, global coloring, ammonia-free options, and customized fashion streaks.",
+      "duration": "60 mins",
+      "durationMinutes": 60,
+      "price": 1200,
+      "imageUrl": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Grey coverage & trendy styling"
+    },
+    {
+      "id": "hair-straightening",
+      "name": "Keratin & Hair Smoothening",
+      "category": "hair",
+      "description": "Long-lasting frizz reduction, silky shine, and intense hair reconstruction.",
+      "duration": "90 mins",
+      "durationMinutes": 90,
+      "price": 2500,
+      "imageUrl": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Unmanageable or curly hair"
+    },
+    {
+      "id": "facial-cleanse",
+      "name": "Fruit / Gold / Diamond Facial",
+      "category": "beauty",
+      "description": "Exfoliation, dead skin removal, face massage, herbal pack for radiant glow.",
+      "popular": true,
+      "tag": "Popular",
+      "duration": "45 mins",
+      "durationMinutes": 45,
+      "price": 750,
+      "imageUrl": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Glow for events and party"
+    },
+    {
+      "id": "de-tan",
+      "name": "Face De-Tan & Cleanup",
+      "category": "beauty",
+      "description": "Instantly removes sun tan, unclogs pores, and revitalizes tired skin.",
+      "duration": "30 mins",
+      "durationMinutes": 30,
+      "price": 400,
+      "imageUrl": "https://images.unsplash.com/photo-1512290900672-1f486d38e217?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Sun damage repair & refreshed skin"
+    },
+    {
+      "id": "head-massage",
+      "name": "Ayurvedic & Herbal Head Massage",
+      "category": "beauty",
+      "description": "Warm oil champi with pressure points to relieve stress and stimulate hair growth.",
+      "duration": "30 mins",
+      "durationMinutes": 30,
+      "price": 300,
+      "imageUrl": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Relaxation and stress relief"
+    },
+    {
+      "id": "kids-haircut",
+      "name": "Kids Gentle Haircut (Boys & Girls)",
+      "category": "family",
+      "description": "Patient, kid-friendly stylists, cartoon distractions, and gentle styling.",
+      "popular": true,
+      "tag": "Family Special",
+      "duration": "25 mins",
+      "durationMinutes": 25,
+      "price": 200,
+      "imageUrl": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Toddlers to 14 years"
+    },
+    {
+      "id": "family-combo",
+      "name": "Family Grooming Combo (Haircut + Beard + Wash)",
+      "category": "family",
+      "description": "Special bundled package for family members visiting together.",
+      "duration": "60 mins",
+      "durationMinutes": 60,
+      "price": 650,
+      "imageUrl": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80",
+      "enabled": true,
+      "idealFor": "Father & Son or Couples"
+    }
+  ],
+  "availability": {
+    "openingTime": "09:00",
+    "closingTime": "22:00",
+    "slotDurationMinutes": 30,
+    "maxBookingsPerSlot": 1,
+    "blockedDates": [],
+    "blockedTimeSlots": [],
+    "holidays": [
+      {
+        "date": "2026-10-31",
+        "name": "Diwali Festive Schedule"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Holiday"
+      }
+    ],
+    "allowSameDayBooking": true,
+    "minAdvanceHours": 1
+  },
+  "notifications": {
+    "enableBrowserNotification": true,
+    "enableWhatsAppAlerts": true,
+    "ownerWhatsAppNumber": "919619853494",
+    "sendCustomerConfirmationWhatsApp": true,
+    "sendReminderWhatsApp": true,
+    "customConfirmationTemplate": "Hello {name}, your appointment for {service} on {date} at {time} at Make Over Family Salon has been confirmed! See you in Tilak Nagar."
+  }
+}
